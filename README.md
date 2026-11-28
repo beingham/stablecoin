@@ -12,7 +12,6 @@ Replication files for *Do Reserve Disclosures Move Stablecoin Markets? Event-Stu
 | `Supplementary_Tables_S1_S2_v11.xlsx` | Table S1 (included events with date sources and event-level results; excluded candidates; market-news calendar; stress events with standardized CARs; dating-sensitivity, multiple-testing, and calendar-matched results) and Table S2 (source-level quality coding with the basis for each code) |
 | `dating_shift_0_10.csv`, `dating_reselect_0_10.csv` | USDC results with proxy dates shifted by 0–10 days, with the event set fixed and with the 21-day rule reapplied (Section 4.2, Table S1e); STEP V13 |
 | `quality_codes_by_criterion.csv`, `quality_index_variants.csv` | Quality codes by criterion and H2 with index versions that omit the criteria requiring judgment (Table S2b); STEP V14 |
-| `intercoder_agreement.py` | Agreement (Cohen's κ) between the authors' codes and an independent second coding |
 | `reserve_composition.csv` | Graded reserve measures for the 45 reports with a breakdown by asset class: government, bank-deposit, and non-government shares (Section 4.4, Table S3); produced by STEP V12 of the notebook |
 | `reserve_lines_circle.csv`, `reserve_lines_circle_other.csv`, `reserve_lines_tether.csv` | Line items copied from each Circle and Tether reserve report, with the stated totals they reconcile to |
 | `tether_report_urls.csv` | Source URLs of Tether's consolidated reserves reports |
