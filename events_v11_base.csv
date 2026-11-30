@@ -34,7 +34,7 @@ event_date,coin,event_type,quality_score,category,new,routine,is_report,descript
 2024-06-27,USDC,neutral,5.0,report,2,1,1,Circle attestation as of 2024-05-31,management signature (report text),1
 2024-07-31,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-06-28,PDF creation date (signature in text within 1 day),1
 2024-08-28,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-07-31,PDF creation date (signature in text within 1 day),1
-2024-09-30,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-08-30,PDF creation date (signature in text within 1 day),1
+2024-09-30,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-08-30,PDF creation date (signature in text 3 days earlier),1
 2024-10-31,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-09-30,PDF creation date (signature in text within 1 day),1
 2024-11-26,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-10-31,PDF creation date (signature in text within 1 day),1
 2024-12-20,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-11-29,PDF creation date (signature in text within 1 day),1
