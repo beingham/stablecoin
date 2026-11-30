@@ -7,7 +7,7 @@ Replication files for *Do Reserve Disclosures Move Stablecoin Markets? Event-Stu
 | File | Contents |
 |---|---|
 | `stablecoin_master_v3.ipynb` | Full analysis. All earlier steps are retained; **STEP V11 reproduces every number in the v11 manuscript** (Tables 4–10, Figures 1–3) and cell V11e the hourly SVB figures (Section 4.5, Figure 4c). |
-| `events_v11_base.csv` | Event sample of v11: 54 routine disclosures (USDT 15, USDC 39) and 7 stress observations, with the recoded quality index, the date type of every event, and a flag for proxy-dated Circle attestations |
+| `events_v11_base.csv` | Event sample of v11: 54 routine disclosures (USDT 15, USDC 39) and 7 stress observations, with the recoded quality index, the date type of every event, and a flag for proxy-dated Circle attestations. The `event_type` column keeps the labels of the submitted version; the positive/neutral labels used in the manuscript (Table 2, Table S1a) are the `label2` values assigned in the notebook (cell V10c) |
 | `circle_attestation_dates_v11.csv` | Circle monthly attestations: reporting date, date printed in the report, PDF creation date, date used, dating method, first Internet Archive capture, and source URL |
 | `Supplementary_Tables_S1_S2_v11.xlsx` | Table S1 (included events with date sources and event-level results; excluded candidates; market-news calendar; stress events with standardized CARs; dating-sensitivity, multiple-testing, and calendar-matched results) and Table S2 (source-level quality coding with the basis for each code) |
 | `dating_shift_0_10.csv`, `dating_reselect_0_10.csv` | USDC results with proxy dates shifted by 0–10 days, with the event set fixed and with the 21-day rule reapplied (Section 4.2, Table S1e); STEP V13 |
@@ -38,11 +38,11 @@ Run `stablecoin_master_v3.ipynb` top to bottom with all CSV files in the same fo
 | File | Contents |
 |---|---|
 | `stablecoin_master_v1.ipynb` | Analysis of the submitted manuscript (22 events) |
-| `event_list_v9.csv` | 22 events of the submitted manuscript with sources and event-level results |
+| `event_list_v9.csv` | 22 events of the submitted manuscript with sources and event-level results; this is also the "22-event sample without Circle's monthly attestations" in Table 6 (rows 1–3) and Table 9 (row 2) of the v11 manuscript |
 
 
 ## How to run
 
-Run `stablecoin_master_v2.ipynb` top to bottom in Google Colab or local Python, with the CSV files in the same folder. With `USE_SNAPSHOT = True` (default) the notebook reads `master_daily.csv` and reproduces the reported numbers exactly. In Colab, cell R00 can also download optional files (hourly USDC/USDT prices for the SVB weekend, daily high/low prices); these are used only in supplementary checks.
+Run `stablecoin_master_v3.ipynb` (round 2; it retains all earlier steps) top to bottom in Google Colab or local Python, with the CSV files in the same folder. With `USE_SNAPSHOT = True` (default) the notebook reads `master_daily.csv` and reproduces the reported numbers exactly. In Colab, cell R00 can also download optional files (hourly USDC/USDT prices for the SVB weekend, daily high/low prices); these are used only in supplementary checks.
 
 Software used for the reported results: Python 3.13, NumPy 2.5, pandas 3.0, SciPy 1.18, statsmodels 0.15, Matplotlib 3.11.
