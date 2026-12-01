@@ -15,7 +15,7 @@ Replication files for *Do Reserve Disclosures Move Stablecoin Markets? Event-Stu
 | `reserve_composition.csv` | Graded reserve measures for the 45 reports with a breakdown by asset class: government, bank-deposit, and non-government shares (Section 4.4, Table S3); produced by STEP V12 of the notebook |
 | `reserve_lines_circle.csv`, `reserve_lines_circle_other.csv`, `reserve_lines_tether.csv` | Line items copied from each Circle and Tether reserve report, with the stated totals they reconcile to |
 | `tether_report_urls.csv` | Source URLs of Tether's consolidated reserves reports |
-| `Supplementary_Tables_S1_S3.xlsx` | Tables S1 and S2 as above, plus Table S3 (reserve composition by report with its line items and sources; graded-measure regressions) |
+| `Supplementary_Tables_S1_S3.xlsx` | Tables S1 and S2 as above, plus Table S1f (regressions, means, and event list of the 22-event sample without Circle's monthly attestations, cited in Sections 4.4 and 4.7) and Table S3 (reserve composition by report with its line items and sources; graded-measure regressions) |
 | `usdc_usd_hourly_bitstamp_svb.csv` | Hourly USDC/USD prices on Bitstamp, 10–12 March 2023 (UTC), from Bitstamp's public API |
 
 Run `stablecoin_master_v3.ipynb` top to bottom with all CSV files in the same folder. Results were checked with Python 3.13 outside Colab.
@@ -38,7 +38,7 @@ Run `stablecoin_master_v3.ipynb` top to bottom with all CSV files in the same fo
 | File | Contents |
 |---|---|
 | `stablecoin_master_v1.ipynb` | Analysis of the submitted manuscript (22 events) |
-| `event_list_v9.csv` | 22 events of the submitted manuscript with sources and event-level results; this is also the "22-event sample without Circle's monthly attestations" in Table 6 (rows 1–3) and Table 9 (row 2) of the v11 manuscript |
+| `event_list_v9.csv` | 22 events of the submitted manuscript with sources and event-level results; this is also the "22-event sample without Circle's monthly attestations" of Table S1f (sheet S1f of `Supplementary_Tables_S1_S3.xlsx`), whose results come from STEP R of the notebook (`R5_H2_revised.csv`, `R13_scenarios_summary.csv`) |
 
 
 ## How to run
