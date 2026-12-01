@@ -6,7 +6,7 @@ Replication files for *Do Reserve Disclosures Move Stablecoin Markets? Event-Stu
 
 | File | Contents |
 |---|---|
-| `stablecoin_master_v3.ipynb` | Full analysis. All earlier steps are retained; **STEP V11 reproduces every number in the v11 manuscript** (Tables 4–10, Figures 1–3) and cell V11e the hourly SVB figures (Section 4.5, Figure 4c). |
+| `stablecoin_master_v3.ipynb` | Full analysis. All earlier steps are retained; **STEP V11 reproduces every number in the v11 manuscript** (Tables 4–10, Figures 1–3) and cell V11e the hourly SVB figures (Section 4.5, Figure 4c). **STEP V15 draws Figures 1, 3 and 4** of the v11 manuscript and saves them in `stablecoin_research/revision/v11_figures/`; Figure 2 is drawn in STEP V11 (`Figure2_v10.png`). |
 | `events_v11_base.csv` | Event sample of v11: 54 routine disclosures (USDT 15, USDC 39) and 7 stress observations, with the recoded quality index, the date type of every event, and a flag for proxy-dated Circle attestations. The `event_type` column keeps the labels of the submitted version; the positive/neutral labels used in the manuscript (Table 2, Table S1a) are the `label2` values assigned in the notebook (cell V10c) |
 | `circle_attestation_dates_v11.csv` | Circle monthly attestations: reporting date, date printed in the report, PDF creation date, date used, dating method, first Internet Archive capture, and source URL |
 | `Supplementary_Tables_S1_S2_v11.xlsx` | Table S1 (included events with date sources and event-level results; excluded candidates; market-news calendar; stress events with standardized CARs; dating-sensitivity, multiple-testing, and calendar-matched results) and Table S2 (source-level quality coding with the basis for each code) |
