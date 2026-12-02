@@ -43,6 +43,6 @@ Run `stablecoin_master_v3.ipynb` top to bottom with all CSV files in the same fo
 
 ## How to run
 
-Run `stablecoin_master_v3.ipynb` (round 2; it retains all earlier steps) top to bottom in Google Colab or local Python, with the CSV files in the same folder. With `USE_SNAPSHOT = True` (default) the notebook reads `master_daily.csv` and reproduces the reported numbers exactly. In Colab, cell R00 can also download optional files (hourly USDC/USDT prices for the SVB weekend, daily high/low prices); these are used only in supplementary checks.
+Run `stablecoin_master_v3.ipynb` (round 2; it retains all earlier steps) top to bottom in Google Colab or local Python, with the CSV files in the same folder. With `USE_SNAPSHOT = True` (default) the notebook reads `master_daily.csv` from the same folder (and downloads it from this repository only if the file is not there) and reproduces the reported numbers exactly. In Colab, cell R00 can also download optional files (hourly USDC/USDT prices for the SVB weekend, daily high/low prices); these are used only in supplementary checks.
 
 Software used for the reported results: Python 3.13, NumPy 2.5, pandas 3.0, SciPy 1.18, statsmodels 0.15, Matplotlib 3.11.
