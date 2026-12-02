@@ -41,7 +41,7 @@ event_date,coin,event_type,quality_score,category,new,routine,is_report,descript
 2025-01-30,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2024-12-31,PDF creation date (signature in text within 1 day),1
 2025-02-27,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2025-01-31,PDF creation date (signature in text within 1 day),1
 2025-03-28,USDC,neutral,5.0,report,1,1,1,Circle attestation as of 2025-02-28,PDF creation date (signature in text within 1 day),1
-2021-05-13,USDT,positive,3.0,report,0,1,1,First reserve breakdown (as of 2021-03-31); composition unattested; CP 49%,issuer announcement,0
+2021-04-29,USDT,neutral,2.0,report,2,1,1,Reserves report and assurance opinion as of 2021-03-31 (totals only),issuer announcement,0
 2021-08-09,USDT,positive,5.0,report,0,1,1,Q2 2021 attestation: CP ratings and maturity buckets disclosed,issuer announcement,0
 2021-10-15,USDT,negative,,enforcement,0,0,0,CFTC order: USD 41M civil penalty for reserve misrepresentation,public event,0
 2021-12-03,USDT,neutral,5.0,report,0,1,1,Q3 2021 attestation (as of 2021-09-30),issuer announcement,0
