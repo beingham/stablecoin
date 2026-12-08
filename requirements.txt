@@ -1,0 +1,10 @@
+# Package versions used for the article (Python 3.13.18)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+# needed only with USE_SNAPSHOT = False (fresh download) or for the rule-based coding script
+yfinance
+requests
+pypdf
