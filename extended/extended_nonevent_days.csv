@@ -1,0 +1,5 @@
+coin,period,days,mean,median,sd
+USDT,before Apr 2021,468,6.4,1.48,76.5
+USDT,from Apr 2021,737,0.01,0.05,6.4
+USDC,before Apr 2021,118,20.62,11.11,62.7
+USDC,from Apr 2021,568,-0.35,-0.13,4.1

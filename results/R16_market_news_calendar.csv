@@ -1,0 +1,38 @@
+date,news,kind,verified
+2021-05-12,Tesla suspends Bitcoin payments,market,1
+2021-05-18,China bans financial institutions from crypto services; May 19 crash,market,1
+2021-05-21,China State Council targets Bitcoin mining,market,1
+2021-06-09,El Salvador passes Bitcoin Law,market,1
+2021-09-07,Bitcoin becomes legal tender in El Salvador; flash crash,market,1
+2021-09-24,PBoC declares all crypto transactions illegal,market,1
+2021-10-19,First US Bitcoin futures ETF (BITO) begins trading,market,1
+2021-11-10,Bitcoin all-time high (~$69k),market,1
+2021-11-15,US infrastructure law with crypto broker reporting signed,regulation,1
+2022-03-09,US executive order on digital assets,regulation,1
+2022-06-12,Celsius pauses withdrawals,market,1
+2022-06-27,Three Arrows Capital default/liquidation order,market,1
+2022-07-13,Celsius files for bankruptcy,market,1
+2022-08-08,OFAC sanctions Tornado Cash (USDC addresses frozen),stablecoin,1
+2022-09-15,Ethereum Merge,market,1
+2023-01-19,Genesis files for bankruptcy,market,1
+2023-02-13,NYDFS orders Paxos to stop minting BUSD,stablecoin,1
+2023-03-08,Silvergate announces wind-down,market,1
+2023-06-05,SEC sues Binance (Coinbase on Jun 6),regulation,1
+2023-06-15,BlackRock files for spot Bitcoin ETF,market,1
+2023-07-13,Ripple partial court win vs SEC,regulation,1
+2023-08-07,PayPal launches PYUSD stablecoin,stablecoin,1
+2023-08-29,Grayscale wins appeal against SEC,regulation,1
+2023-11-21,Binance $4.3B settlement; CZ steps down,regulation,1
+2024-01-10,SEC approves spot Bitcoin ETFs,regulation,1
+2024-03-14,Bitcoin all-time high (~$73k),market,1
+2024-04-20,Bitcoin halving,market,1
+2024-05-23,SEC approves spot Ether ETF filings,regulation,1
+2024-06-30,EU MiCA stablecoin rules apply,stablecoin,1
+2024-08-05,Global market sell-off (yen carry unwind),market,1
+2024-11-05,US presidential election,market,1
+2024-12-05,Bitcoin crosses $100k,market,1
+2024-12-30,MiCA fully applicable; EU venues restrict non-compliant stablecoins,stablecoin,0
+2025-01-23,US executive order on digital assets (stablecoins),regulation,1
+2025-02-21,Bybit exchange hack,market,1
+2025-03-06,US Strategic Bitcoin Reserve executive order,regulation,1
+2025-04-02,US tariff announcement; risk-asset sell-off,market,1
